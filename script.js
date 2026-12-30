@@ -37,7 +37,7 @@ const translations = {
     heroGreeting: "مرحباً، أنا",
     heroName: "أسامة أيمن شعبان",
     heroRole: "متخصص في التسويق الرقمي | طالب بالفرقة الرابعة، إدارة أعمال، جامعة الزقازيق",
-    heroTagline: "أبني حضورًا رقميًا مؤثرًا يجمع بين الإبداع، الإعلانات المدفوعة، وتحليل البيانات، مع شغف ثانوي بإدارة الموارد البشرية.",
+    heroTagline: "أبني حضورًا رقميًا مؤثرًا يجمع بين الإبداع، الإعلانات المدفوعة، وتحليل البيانات، مع شغف ثانوي بإدارة الموارد البشرية وإدارة المشروعات والمخاطر.",
     heroContactBtn: "تواصل معي",
     heroCvBtn: "تحميل السيرة الذاتية",
 
@@ -45,14 +45,14 @@ const translations = {
     aboutTitle: "من أنا وما الذي أسعى إليه؟",
     aboutHeading: "رحلتي الأكاديمية وشغفي المهني",
     aboutText1: "أنا أسامة أيمن شعبان، طالب بالفرقة الرابعة بكلية التجارة — شعبة إدارة الأعمال بجامعة الزقازيق. خلال دراستي في إدارة الأعمال، اكتسبت أساسًا قويًا في التخطيط الاستراتيجي، سلوك المستهلك، وإدارة المؤسسات، مما ساعدني على فهم كيفية ارتباط التسويق بأهداف الأعمال الشاملة.",
-    aboutText2: "ينصب تركيزي الأساسي على مجال التسويق الرقمي؛ بدءًا من إدارة صفحات التواصل الاجتماعي وكتابة المحتوى الإبداعي، وصولًا إلى إعداد الحملات الإعلانية المدفوعة وتحليل البيانات لتحسين الأداء. وإلى جانب ذلك، أمتلك اهتمامًا ثانويًا بمجال الموارد البشرية (HR) وفهم كيفية استقطاب المواهب وبناء بيئة عمل منتجة.",
+    aboutText2: "ينصب تركيزي الأساسي على مجال التسويق الرقمي؛ بدءًا من إدارة صفحات التواصل الاجتماعي وكتابة المحتوى الإبداعي، وصولًا إلى إعداد الحملات الإعلانية المدفوعة وتحليل البيانات لتحسين الأداء. وإلى جانب ذلك، أمتلك اهتمامًا ثانويًا بمجال الموارد البشرية (HR) وفهم كيفية استقطاب المواهب وبناء بيئة عمل منتجة، واهتمامًا بإدارة المشروعات وإدارة المخاطر: تخطيط المشروع، متابعة التنفيذ، وتحديد المخاطر قبل ما تتحول لمشكلة.",
     aboutText3: "هدفي المهني الحالي هو الانضمام إلى فريق عمل عبر فرصة تدريب عملي (Internship) أو وظيفتي الأولى، بالإضافة إلى تنفيذ مشاريع عمل حر (Freelance) أساعد من خلالها الشركات والعلامات التجارية على بناء حضور رقمي فعّال وتحقيق نمو حقيقي ومستدام.",
     aboutEduLabel: "التعليم",
     aboutEduValue: "إدارة الأعمال — جامعة الزقازيق",
     aboutEduSub: "الفرقة الرابعة",
     aboutFocusLabel: "التركيز الأساسي",
     aboutFocusValue: "التسويق الرقمي (Digital Marketing)",
-    aboutFocusSub: "اهتمام ثانوي: الموارد البشرية (HR)",
+    aboutFocusSub: "اهتمامات ثانوية: الموارد البشرية، إدارة المشروعات والمخاطر",
     aboutGoalsLabel: "الأهداف الحالية",
     aboutGoalsValue: "تدريب عملي • وظيفة أولى • عمل حر",
     aboutGoalsSub: "جاهز للتعلم السريع وتحقيق قيمة حقيقية",
@@ -104,6 +104,8 @@ const translations = {
       "إعلانات ميتا",
       "إعلانات جوجل",
       "الموارد البشرية",
+      "إدارة المشروعات",
+      "إدارة المخاطر",
     ],
 
     toolsEyebrow: "الأدوات",
@@ -117,7 +119,7 @@ const translations = {
     edu1Desc: "طالب بالفرقة الرابعة، مع تركيز على مبادئ التسويق، الإدارة الاستراتيجية، سلوك المستهلك، وأساسيات الموارد البشرية.",
     edu2Badge: "دراسة ذاتية وتدريب",
     edu2Date: "مستمر",
-    edu2Title: "تطوير مستمر في التسويق الرقمي والموارد البشرية",
+    edu2Title: "تطوير مستمر في التسويق الرقمي والموارد البشرية وإدارة المشروعات",
     edu2Desc: "تطبيق عملي من خلال الدورات التدريبية، المشاريع الجامعية، ومتابعة أحدث ممارسات التسويق الرقمي وتحليل الأداء.",
 
     expEyebrow: "الخبرات",
@@ -295,7 +297,7 @@ const translations = {
     heroGreeting: "Hello, I am",
     heroName: "Osama Ayman Shaban",
     heroRole: "Digital Marketing Specialist | 4th-Year Business Administration Student, Zagazig University",
-    heroTagline: "Building impactful digital presence through creative content, paid advertising, and data analysis, with a secondary interest in Human Resources.",
+    heroTagline: "Building impactful digital presence through creative content, paid advertising, and data analysis, with a secondary interest in Human Resources, project management and risk management.",
     heroContactBtn: "Contact me",
     heroCvBtn: "Download CV",
 
@@ -303,14 +305,14 @@ const translations = {
     aboutTitle: "Who I Am & What I Aim For",
     aboutHeading: "Academic Journey & Career Passion",
     aboutText1: "I am Osama Ayman Shaban, a 4th-year Business Administration student at Zagazig University. Through my Business Administration studies, I built a solid foundation in strategic planning, consumer behavior, and organizational management, helping me connect marketing efforts directly to business goals.",
-    aboutText2: "My primary focus is Digital Marketing—ranging from social media management and creative content writing to paid advertising campaigns and data-driven optimization. Alongside this, I hold a secondary interest in Human Resources (HR) and understanding how teams are built and motivated.",
+    aboutText2: "My primary focus is Digital Marketing—ranging from social media management and creative content writing to paid advertising campaigns and data-driven optimization. Alongside this, I hold a secondary interest in Human Resources (HR) and in how teams are built and motivated, plus a growing interest in project management and risk management: planning the work, tracking delivery, and spotting risks before they turn into problems.",
     aboutText3: "My current career goal is to join a driven team through an internship or my first full-time role, while also taking on freelance projects to help brands grow their digital presence with clarity and measurable effort.",
     aboutEduLabel: "Education",
     aboutEduValue: "Business Administration — Zagazig University",
     aboutEduSub: "4th Year",
     aboutFocusLabel: "Primary Focus",
     aboutFocusValue: "Digital Marketing",
-    aboutFocusSub: "Secondary Interest: Human Resources (HR)",
+    aboutFocusSub: "Secondary Interests: HR, Project & Risk Management",
     aboutGoalsLabel: "Current Goals",
     aboutGoalsValue: "Internship • First Job • Freelance",
     aboutGoalsSub: "Ready to learn fast and deliver measurable value",
@@ -362,6 +364,8 @@ const translations = {
       "Meta Ads",
       "Google Ads",
       "HR Basics",
+      "Project Management",
+      "Risk Management",
     ],
 
     toolsEyebrow: "Tools",
@@ -375,7 +379,7 @@ const translations = {
     edu1Desc: "4th-year student focusing on marketing principles, strategic management, consumer behavior, and HR fundamentals.",
     edu2Badge: "Self-Study & Training",
     edu2Date: "Ongoing",
-    edu2Title: "Continuous Learning in Digital Marketing & HR",
+    edu2Title: "Continuous Learning in Digital Marketing, HR & Project Management",
     edu2Desc: "Hands-on practice through training courses, university projects, and staying up to date with digital marketing and analytics.",
 
     expEyebrow: "Experience",
@@ -594,18 +598,6 @@ const DEFAULT_PROJECTS = [
     },
     result: { ar: "", en: "" },
   },
-  {
-    category: "ecommerce",
-    image: "",
-    tag: { ar: "تجارة إلكترونية 2025", en: "E-commerce 2025" },
-    title: { ar: "PEKO: متجر ملابس إلكتروني", en: "PEKO: clothing e-commerce store" },
-    desc: {
-      ar: "متجر إلكتروني من صفحة واحدة لماركة ملابس، مبني بـ HTML وJavaScript: أكثر من 45 منتج، فلترة أقسام، سلة، مفضلة، أكواد خصم، وضع ليلي، وتجربة شراء كاملة.",
-      en: "A single-page e-commerce store for a clothing brand built in vanilla HTML/JS: 45+ products, category filters, cart, wishlist, coupon codes, dark mode and a full checkout flow.",
-    },
-    role: { ar: "التصميم والتطوير بالكامل.", en: "Designed and built it end to end." },
-    result: { ar: "", en: "" },
-  },
 ];
 
 const DEFAULT_EXPERIENCE = [
@@ -689,7 +681,6 @@ let lastFocusedElement = null;
    DOM Elements
    ========================================================= */
 const htmlEl = document.documentElement;
-const introLoaderEl = document.getElementById("intro-loader");
 const scrollProgressEl = document.getElementById("scroll-progress");
 const themeToggleBtn = document.getElementById("theme-toggle");
 const themeLabelEl = document.getElementById("theme-label");
@@ -697,6 +688,7 @@ const langToggleBtn = document.getElementById("lang-toggle");
 const langLabelEl = document.getElementById("lang-label");
 const menuToggleBtn = document.getElementById("menu-toggle");
 const navLinksEl = document.getElementById("nav-links");
+const navBackdropEl = document.getElementById("nav-backdrop");
 const certificatesGridEl = document.getElementById("certificates-grid");
 
 const colorPanelToggleBtn = document.getElementById("color-panel-toggle");
@@ -903,9 +895,9 @@ function triggerSwitchAnimation(callback) {
   window.setTimeout(() => {
     callback();
     window.requestAnimationFrame(() => {
-      document.body.classList.remove("is-switching");
+      window.setTimeout(() => document.body.classList.remove("is-switching"), 40);
     });
-  }, 140);
+  }, 160);
 }
 
 function applyTheme(theme) {
@@ -961,6 +953,8 @@ function applyLanguage(lang) {
   renderCertificateFilters();
   renderCertificates();
   renderOptionalLists();
+  if (openProjectId) renderProjectPanel(openProjectId);
+  observeReveals(document);
   if (sphereLabelsUpdater) sphereLabelsUpdater();
   if (typeof refreshEditModeUI === "function") refreshEditModeUI();
 }
@@ -1014,23 +1008,11 @@ function renderOptionalLists() {
 }
 
 /* =========================================================
-   Intro Loader ("OA")
+   Hero Entrance (no loader: the hero plays in front of the visitor)
    ========================================================= */
-function hideIntroLoader() {
+function showHeroEntrance() {
   const profileWrap = document.getElementById("hero-profile-wrap");
-  if (!introLoaderEl) {
-    if (profileWrap) profileWrap.classList.add("is-entered");
-    return;
-  }
-  if (prefersReducedMotion) {
-    introLoaderEl.classList.add("is-done");
-    if (profileWrap) profileWrap.classList.add("is-entered");
-    return;
-  }
-  window.setTimeout(() => {
-    introLoaderEl.classList.add("is-done");
-    if (profileWrap) profileWrap.classList.add("is-entered");
-  }, 550);
+  if (profileWrap) profileWrap.classList.add("is-entered");
 }
 
 /* =========================================================
@@ -1120,6 +1102,8 @@ function renderExperience() {
 
     container.appendChild(article);
   });
+
+  observeReveals(container);
 }
 
 function renderProjects() {
@@ -1128,13 +1112,16 @@ function renderProjects() {
   const activeFilterBtn = document.querySelector("#projects .filter-btn.active");
   const activeFilter = activeFilterBtn ? activeFilterBtn.getAttribute("data-filter") : "all";
   const dict = translations[currentLang];
+  const openLabel = currentLang === "ar" ? "اعرف الحالة كاملة" : "Read the full case";
 
   gridEl.innerHTML = "";
   portfolioState.projects.forEach((proj) => {
+    const projectId = getProjectId(proj);
     const card = document.createElement("article");
     const shouldHide = activeFilter !== "all" && proj.category !== activeFilter;
     card.className = `card project-card tilt-card${shouldHide ? " is-hidden" : ""}`;
     card.setAttribute("data-category", proj.category || "digital-marketing");
+    if (projectId) card.setAttribute("data-project-id", projectId);
 
     const thumbHtml = proj.image
       ? `<div class="project-thumb"><img src="${proj.image}" alt="${getLocalizedText(proj.title)}" loading="lazy" /></div>`
@@ -1151,6 +1138,9 @@ function renderProjects() {
     const detailsHtml = roleRow || resultRow
       ? `<dl class="project-details">${roleRow}${resultRow}</dl>`
       : "";
+    const openHtml = projectId
+      ? `<button type="button" class="project-open" data-project-id="${projectId}"><span>${openLabel}</span>${PROJECT_ARROW_SVG}</button>`
+      : "";
 
     card.innerHTML = `
       <div class="project-top">
@@ -1160,11 +1150,13 @@ function renderProjects() {
         <p class="project-desc">${getLocalizedText(proj.desc)}</p>
       </div>
       ${detailsHtml}
+      ${openHtml}
     `;
     gridEl.appendChild(card);
   });
 
   bindTiltToCards(gridEl.querySelectorAll(".tilt-card"));
+  observeReveals(gridEl);
 }
 
 const CERT_CATEGORY_LABELS = {
@@ -1212,13 +1204,6 @@ function renderCertificateFilters() {
       activeCertCategory = catValue;
       renderCertificateFilters();
       renderCertificates();
-      if (typeof gsap !== "undefined" && !prefersReducedMotion) {
-        gsap.fromTo(
-          "#certificates-grid .certificate-card",
-          { opacity: 0, y: 14, scale: 0.97 },
-          { opacity: 1, y: 0, scale: 1, duration: 0.3, stagger: 0.03, ease: "power2.out", clearProps: "transform" }
-        );
-      }
     });
     return btn;
   };
@@ -1270,11 +1255,14 @@ function renderCertificates() {
   });
 
   bindTiltToCards(certificatesGridEl.querySelectorAll(".tilt-card"));
+  observeReveals(certificatesGridEl);
 }
 
 function initCertificateFilters() {
   renderCertificateFilters();
 }
+
+let lightboxCloseTimer = null;
 
 function openLightboxItem(item, triggerEl) {
   if (!item || !item.image) return;
@@ -1284,9 +1272,17 @@ function openLightboxItem(item, triggerEl) {
   lightboxTitleEl.textContent = item.title || "";
   lightboxIssuerEl.textContent = item.subtitle || "";
 
+  if (lightboxCloseTimer) {
+    window.clearTimeout(lightboxCloseTimer);
+    lightboxCloseTimer = null;
+  }
+
   lightboxEl.hidden = false;
   document.body.style.overflow = "hidden";
-  lightboxCloseBtn.focus();
+  window.requestAnimationFrame(() => {
+    lightboxEl.classList.add("is-open");
+    lightboxCloseBtn.focus({ preventScroll: true });
+  });
 }
 
 function openLightbox(index, triggerEl) {
@@ -1306,220 +1302,19 @@ function openLightbox(index, triggerEl) {
 }
 
 function closeLightbox() {
-  if (lightboxEl.hidden) return;
-  lightboxEl.hidden = true;
-  lightboxImgEl.src = "";
-  document.body.style.overflow = "";
-  if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
-    lastFocusedElement.focus();
-  }
+  if (!lightboxEl || lightboxEl.hidden || !lightboxEl.classList.contains("is-open")) return;
+  lightboxEl.classList.remove("is-open");
+  lightboxCloseTimer = window.setTimeout(() => {
+    lightboxEl.hidden = true;
+    lightboxImgEl.src = "";
+    if (!openProjectId) document.body.style.overflow = "";
+    if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
+      lastFocusedElement.focus({ preventScroll: true });
+    }
+    lightboxCloseTimer = null;
+  }, 240);
 }
 
-/* =========================================================
-   Three.js Hero Scene (Particle Network + Wireframes)
-   ========================================================= */
-function initHero3D() {
-  const canvas = document.getElementById("hero-canvas");
-  const heroSection = document.getElementById("hero");
-  if (!canvas || !heroSection || typeof THREE === "undefined" || prefersReducedMotion) {
-    if (canvas) canvas.style.display = "none";
-    return;
-  }
-
-  let renderer;
-  try {
-    renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-  } catch (e) {
-    canvas.style.display = "none";
-    return;
-  }
-
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
-  camera.position.z = 16;
-
-  const palette = getActivePalette();
-
-  const particleCount = isMobileViewport() ? 36 : 80;
-  const maxDist = isMobileViewport() ? 3.8 : 4.2;
-  const bounds = { x: 14, y: 8, z: 6 };
-
-  const positions = new Float32Array(particleCount * 3);
-  const velocities = [];
-
-  for (let i = 0; i < particleCount; i++) {
-    positions[i * 3] = (Math.random() - 0.5) * bounds.x * 2;
-    positions[i * 3 + 1] = (Math.random() - 0.5) * bounds.y * 2;
-    positions[i * 3 + 2] = (Math.random() - 0.5) * bounds.z * 2;
-    velocities.push({
-      x: (Math.random() - 0.5) * 0.014,
-      y: (Math.random() - 0.5) * 0.014,
-      z: (Math.random() - 0.5) * 0.01,
-    });
-  }
-
-  const particleGeo = new THREE.BufferGeometry();
-  particleGeo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
-  const particleMat = new THREE.PointsMaterial({
-    color: palette.primary,
-    size: 0.14,
-    transparent: true,
-    opacity: 0.85,
-  });
-  scene.add(new THREE.Points(particleGeo, particleMat));
-
-  const linePositions = new Float32Array(particleCount * particleCount * 6);
-  const lineGeo = new THREE.BufferGeometry();
-  lineGeo.setAttribute("position", new THREE.BufferAttribute(linePositions, 3));
-  const lineMat = new THREE.LineBasicMaterial({
-    color: palette.secondary,
-    transparent: true,
-    opacity: 0.22,
-  });
-  scene.add(new THREE.LineSegments(lineGeo, lineMat));
-
-  const wireframeGroup = new THREE.Group();
-  const shapeMat1 = new THREE.MeshBasicMaterial({
-    color: palette.primary,
-    wireframe: true,
-    transparent: true,
-    opacity: 0.28,
-  });
-  const shapeMat2 = new THREE.MeshBasicMaterial({
-    color: palette.secondary,
-    wireframe: true,
-    transparent: true,
-    opacity: 0.22,
-  });
-
-  const ico = new THREE.Mesh(new THREE.IcosahedronGeometry(2.1, 0), shapeMat1);
-  ico.position.set(6.5, 2.2, -2);
-  const oct = new THREE.Mesh(new THREE.OctahedronGeometry(1.5, 0), shapeMat2);
-  oct.position.set(-7, -2.5, -1);
-  const torus = new THREE.Mesh(new THREE.TorusGeometry(1.6, 0.38, 8, 20), shapeMat1);
-  torus.position.set(4.5, -3.8, -3);
-
-  wireframeGroup.add(ico, oct, torus);
-  scene.add(wireframeGroup);
-
-  heroThemeUpdater = (colors) => {
-    particleMat.color.set(colors.primary);
-    lineMat.color.set(colors.secondary);
-    shapeMat1.color.set(colors.primary);
-    shapeMat2.color.set(colors.secondary);
-  };
-
-  function resize() {
-    const width = heroSection.clientWidth;
-    const height = heroSection.clientHeight;
-    if (!width || !height) return;
-    renderer.setSize(width, height, false);
-    camera.aspect = width / height;
-    camera.updateProjectionMatrix();
-  }
-  resize();
-  window.addEventListener("resize", resize);
-
-  const pointer = { x: 0, y: 0, targetX: 0, targetY: 0 };
-  const updatePointer = (clientX, clientY) => {
-    const rect = heroSection.getBoundingClientRect();
-    pointer.targetX = ((clientX - rect.left) / rect.width - 0.5) * 2;
-    pointer.targetY = ((clientY - rect.top) / rect.height - 0.5) * -2;
-  };
-  heroSection.addEventListener("mousemove", (e) => updatePointer(e.clientX, e.clientY));
-  heroSection.addEventListener(
-    "touchmove",
-    (e) => {
-      if (e.touches[0]) updatePointer(e.touches[0].clientX, e.touches[0].clientY);
-    },
-    { passive: true }
-  );
-
-  let isHeroVisible = true;
-  let rafId = null;
-
-  if ("IntersectionObserver" in window) {
-    const obs = new IntersectionObserver(
-      (entries) => {
-        isHeroVisible = entries[0].isIntersecting;
-        if (isHeroVisible && !rafId) animate();
-      },
-      { threshold: 0.05 }
-    );
-    obs.observe(heroSection);
-  }
-
-  document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && isHeroVisible && !rafId) animate();
-  });
-
-  function animate() {
-    if (!isHeroVisible || document.hidden) {
-      rafId = null;
-      return;
-    }
-
-    pointer.x += (pointer.targetX - pointer.x) * 0.05;
-    pointer.y += (pointer.targetY - pointer.y) * 0.05;
-
-    camera.position.x = pointer.x * 1.4;
-    camera.position.y = pointer.y * 0.9;
-    camera.lookAt(0, 0, 0);
-
-    const posAttr = particleGeo.attributes.position;
-    let lineVertexCount = 0;
-
-    for (let i = 0; i < particleCount; i++) {
-      const ix = i * 3;
-      positions[ix] += velocities[i].x;
-      positions[ix + 1] += velocities[i].y;
-      positions[ix + 2] += velocities[i].z;
-
-      if (Math.abs(positions[ix]) > bounds.x) velocities[i].x *= -1;
-      if (Math.abs(positions[ix + 1]) > bounds.y) velocities[i].y *= -1;
-      if (Math.abs(positions[ix + 2]) > bounds.z) velocities[i].z *= -1;
-
-      for (let j = i + 1; j < particleCount; j++) {
-        const jx = j * 3;
-        const dx = positions[ix] - positions[jx];
-        const dy = positions[ix + 1] - positions[jx + 1];
-        const dz = positions[ix + 2] - positions[jx + 2];
-        const distSq = dx * dx + dy * dy + dz * dz;
-
-        if (distSq < maxDist * maxDist) {
-          linePositions[lineVertexCount++] = positions[ix];
-          linePositions[lineVertexCount++] = positions[ix + 1];
-          linePositions[lineVertexCount++] = positions[ix + 2];
-          linePositions[lineVertexCount++] = positions[jx];
-          linePositions[lineVertexCount++] = positions[jx + 1];
-          linePositions[lineVertexCount++] = positions[jx + 2];
-        }
-      }
-    }
-
-    posAttr.needsUpdate = true;
-    lineGeo.setDrawRange(0, lineVertexCount / 3);
-    lineGeo.attributes.position.needsUpdate = true;
-
-    ico.rotation.x += 0.003;
-    ico.rotation.y += 0.004;
-    oct.rotation.x -= 0.004;
-    oct.rotation.y += 0.003;
-    torus.rotation.x += 0.0025;
-    torus.rotation.z -= 0.0035;
-
-    renderer.render(scene, camera);
-    rafId = window.requestAnimationFrame(animate);
-  }
-
-  animate();
-}
-
-/* =========================================================
-   Rotating 3D Sphere of Marketing Skills
-   ========================================================= */
 function initSkillsSphere() {
   const wrapEl = document.getElementById("skills-sphere-wrap");
   const canvas = document.getElementById("skills-sphere-canvas");
@@ -1727,42 +1522,6 @@ function bindTiltToCards(cards) {
 function initDesktopInteractions() {
   if (!isDesktopPointer || prefersReducedMotion) return;
 
-  const dot = document.getElementById("cursor-dot");
-  const ring = document.getElementById("cursor-ring");
-  if (dot && ring) {
-    document.body.classList.add("has-custom-cursor");
-    let ringX = 0;
-    let ringY = 0;
-    let mouseX = 0;
-    let mouseY = 0;
-
-    window.addEventListener("mousemove", (e) => {
-      mouseX = e.clientX;
-      mouseY = e.clientY;
-      dot.style.left = `${mouseX}px`;
-      dot.style.top = `${mouseY}px`;
-      dot.classList.add("is-visible");
-      ring.classList.add("is-visible");
-    });
-
-    const followCursor = () => {
-      ringX += (mouseX - ringX) * 0.16;
-      ringY += (mouseY - ringY) * 0.16;
-      ring.style.left = `${ringX}px`;
-      ring.style.top = `${ringY}px`;
-      window.requestAnimationFrame(followCursor);
-    };
-    followCursor();
-
-    document.addEventListener("mouseover", (e) => {
-      if (e.target.closest("a, button, .card")) {
-        ring.classList.add("is-hovering");
-      } else {
-        ring.classList.remove("is-hovering");
-      }
-    });
-  }
-
   document.querySelectorAll(".magnetic").forEach((btn) => {
     btn.addEventListener("mousemove", (e) => {
       const rect = btn.getBoundingClientRect();
@@ -1808,12 +1567,34 @@ function initProjectFilters() {
 }
 
 function initFaqAccordion() {
-  document.querySelectorAll(".faq-question").forEach((btn) => {
+  document.querySelectorAll(".faq-item").forEach((item) => {
+    const btn = item.querySelector(".faq-question");
+    const answer = item.querySelector(".faq-answer");
+    if (!btn || !answer) return;
+
+    answer.style.maxHeight = "0px";
+
+    answer.addEventListener("transitionend", (event) => {
+      if (event.propertyName !== "max-height") return;
+      if (item.classList.contains("is-open")) {
+        answer.style.maxHeight = "none";
+      }
+    });
+
     btn.addEventListener("click", () => {
-      const expanded = btn.getAttribute("aria-expanded") === "true";
-      const answer = btn.nextElementSibling;
-      btn.setAttribute("aria-expanded", String(!expanded));
-      if (answer) answer.hidden = expanded;
+      const isOpen = item.classList.contains("is-open");
+      if (isOpen) {
+        answer.style.maxHeight = `${answer.scrollHeight}px`;
+        window.requestAnimationFrame(() => {
+          item.classList.remove("is-open");
+          btn.setAttribute("aria-expanded", "false");
+          answer.style.maxHeight = "0px";
+        });
+      } else {
+        item.classList.add("is-open");
+        btn.setAttribute("aria-expanded", "true");
+        answer.style.maxHeight = `${answer.scrollHeight}px`;
+      }
     });
   });
 }
@@ -1895,6 +1676,7 @@ function initColorPanel() {
    ========================================================= */
 function initMotionGraphics() {
   if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined" || prefersReducedMotion) {
+    document.documentElement.classList.remove("js-motion");
     if (scrollProgressEl) {
       window.addEventListener(
         "scroll",
@@ -1924,23 +1706,34 @@ function initMotionGraphics() {
     });
   }
 
-  gsap.from(".hero .word", {
-    yPercent: 110,
-    opacity: 0,
-    duration: 0.7,
-    stagger: 0.05,
-    ease: "power3.out",
-    delay: 0.35,
-  });
+  gsap.set(".hero-title", { opacity: 1 });
 
-  gsap.from(".hero-anim", {
-    y: 22,
-    opacity: 0,
-    duration: 0.65,
-    stagger: 0.1,
-    ease: "power2.out",
-    delay: 0.45,
-  });
+  gsap.fromTo(
+    ".hero .word",
+    { yPercent: 110, opacity: 0 },
+    {
+      yPercent: 0,
+      opacity: 1,
+      duration: 0.75,
+      stagger: 0.05,
+      ease: "power3.out",
+      delay: 0.05,
+    }
+  );
+
+  gsap.fromTo(
+    ".hero-anim",
+    { y: 22, opacity: 0 },
+    {
+      y: 0,
+      opacity: 1,
+      duration: 0.65,
+      stagger: 0.1,
+      ease: "power2.out",
+      delay: 0.18,
+      clearProps: "transform",
+    }
+  );
 
   document.querySelectorAll(".reveal-section").forEach((section) => {
     if (section.hidden) return;
@@ -1961,23 +1754,9 @@ function initMotionGraphics() {
       });
     }
 
-    const cards = section.querySelectorAll(".card");
-    if (cards.length) {
-      gsap.from(cards, {
-        y: 26,
-        opacity: 0,
-        duration: 0.55,
-        stagger: 0.08,
-        ease: "power2.out",
-        clearProps: "transform",
-        scrollTrigger: {
-          trigger: section,
-          start: "top 80%",
-          once: true,
-        },
-      });
-    }
   });
+
+  observeReveals(document);
 
   document.querySelectorAll(".draw-svg").forEach((svg) => {
     const shapes = svg.querySelectorAll("path, circle, rect, line, polyline, polygon");
@@ -2020,17 +1799,29 @@ function initMotionGraphics() {
 /* =========================================================
    Mobile Menu & Event Listeners
    ========================================================= */
+function setMobileMenu(open) {
+  const isOpen = typeof open === "boolean" ? open : !navLinksEl.classList.contains("open");
+  navLinksEl.classList.toggle("open", isOpen);
+  menuToggleBtn.classList.toggle("is-open", isOpen);
+  menuToggleBtn.setAttribute("aria-expanded", String(isOpen));
+  if (navBackdropEl) navBackdropEl.classList.toggle("is-visible", isOpen);
+}
+
 function closeMobileMenu() {
-  navLinksEl.classList.remove("open");
-  menuToggleBtn.setAttribute("aria-expanded", "false");
+  setMobileMenu(false);
 }
 
 if (themeToggleBtn) themeToggleBtn.addEventListener("click", cycleTheme);
 langToggleBtn.addEventListener("click", toggleLanguage);
 
-menuToggleBtn.addEventListener("click", () => {
-  const isOpen = navLinksEl.classList.toggle("open");
-  menuToggleBtn.setAttribute("aria-expanded", String(isOpen));
+menuToggleBtn.addEventListener("click", () => setMobileMenu());
+
+if (navBackdropEl) navBackdropEl.addEventListener("click", closeMobileMenu);
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth >= 1024 && navLinksEl.classList.contains("open")) {
+    setMobileMenu(false);
+  }
 });
 
 navLinksEl.querySelectorAll("a").forEach((link) => {
@@ -2043,6 +1834,7 @@ lightboxBackdropEl.addEventListener("click", closeLightbox);
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
     closeLightbox();
+    closeProjectPanel();
     closeMobileMenu();
     if (colorPanelEl && !colorPanelEl.hidden) {
       colorPanelEl.hidden = true;
@@ -2180,12 +1972,18 @@ async function compressImageFile(file, maxDim = 1400, quality = 0.82) {
   });
 }
 
+function isRemovedProject(project) {
+  const title = project && project.title;
+  const titles = title && typeof title === "object" ? Object.values(title) : [title];
+  return titles.some((value) => /peko|بيكو/i.test(String(value || "")));
+}
+
 function mergePortfolioData(source) {
   if (!source || typeof source !== "object") return;
   if ("profilePhoto" in source) portfolioState.profilePhoto = source.profilePhoto;
   if ("cv" in source) portfolioState.cv = source.cv;
   if (Array.isArray(source.experience)) portfolioState.experience = source.experience;
-  if (Array.isArray(source.projects)) portfolioState.projects = source.projects;
+  if (Array.isArray(source.projects)) portfolioState.projects = source.projects.filter((project) => !isRemovedProject(project));
 
   if (Array.isArray(source.certificates)) {
     const base = getBaseCertificates();
@@ -2712,6 +2510,13 @@ async function initPortfolioData() {
         saved.cv = null;
         dirty = true;
       }
+      if (Array.isArray(saved.projects)) {
+        const filteredProjects = saved.projects.filter((project) => !isRemovedProject(project));
+        if (filteredProjects.length !== saved.projects.length) {
+          saved.projects = filteredProjects;
+          dirty = true;
+        }
+      }
       if (dirty) {
         await idbSaveState(saved);
       }
@@ -2736,6 +2541,422 @@ async function initPortfolioData() {
   renderCertificateFilters();
   renderCertificates();
   if (refreshEditModeUI) refreshEditModeUI();
+  observeReveals(document);
+  if (typeof ScrollTrigger !== "undefined") ScrollTrigger.refresh();
+}
+
+/* =========================================================
+   Project Detail Panel (one page, no routes)
+   ========================================================= */
+const PROJECT_ARROW_SVG =
+  '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>';
+
+const PROJECT_IDS_BY_IMAGE = {
+  "assets/projects/subway.jpg": "subway",
+  "assets/projects/juhayna.jpg": "juhayna",
+  "assets/projects/reaya.jpg": "reaya",
+  "assets/projects/carak.jpg": "carak",
+};
+
+function getProjectId(project) {
+  if (!project) return "";
+  if (project.id) return project.id;
+  return PROJECT_IDS_BY_IMAGE[project.image] || "";
+}
+
+const PROJECT_DETAILS = {
+  subway: {
+    image: "assets/projects/subway.jpg",
+    tag: { ar: "مفهوم حملة متكاملة (2026)", en: "Integrated campaign concept (2026)" },
+    title: { ar: "صب واي مصر: حملة «Made My Way»", en: "Subway Egypt: Made My Way" },
+    blocks: [
+      {
+        label: { ar: "الموقف", en: "The situation" },
+        text: {
+          ar: "صب واي معروفة في مصر كعلامة «أكل صحي»، وده بالظبط المشكلة: علامة محترمة بس مش شهية، واللي بيدور على حاجة يتفنن فيها بيروح لسلسلة تانية. والسوق مش واقف: قطاع الأكل السريع في مصر بينمو 12–15% في السنة، والجمهور صغير في السن وبيعتمد على تطبيقات الدليفري، والوعي الصحي بيزيد عند جيل Z، لكن السعر والطعم لسه هما اللي بيحسموا قرار الشراء.",
+          en: "Subway is known in Egypt as the healthy option, and that is the problem: a respected brand but not a craveable one, so anyone looking for food they actually want goes elsewhere. The market is not standing still either. Egypt's quick-service sector is growing 12-15% a year, the audience is young and lives on delivery apps, and health awareness is rising among Gen Z, but price and taste still decide the purchase.",
+        },
+      },
+      {
+        label: { ar: "الإنسايت", en: "The insight" },
+        text: {
+          ar: "في مصر، حياة الواحد مليانة قرارات بياخدها عنه. الأكل من القليل اللي لسه في إيده.",
+          en: "In Egypt, life is full of decisions other people make for you. Food is one of the few still in your hands.",
+        },
+      },
+      {
+        label: { ar: "الفكرة", en: "The idea" },
+        text: {
+          ar: "«Made My Way»: الحملة بتعرض المواقف اليومية اللي حد تاني بيقرر فيها، وبعدها تقطع على لحظة صب واي اللي إنت فيها اللي بتختار. الشعار: Subway. Made My Way. وجُمل مساندة زي «محدش بيقرر غيرك» و«إنت الشيف، إحنا بنساعد بس».",
+          en: "Made My Way: show the everyday moments where someone else decides, then cut to the Subway moment where you do. Tagline: Subway. Made My Way. Supporting lines like 'No one decides but you' and 'You are the chef, we just help'.",
+        },
+      },
+      {
+        label: { ar: "اللي عملته", en: "What I did" },
+        items: [
+          {
+            ar: "تشخيص العلامة والسوق: مكان صب واي الحالي، وفرص النمو في مصر، والمواسم اللي تستاهل حملة (رمضان، العودة للمدارس، الصيف).",
+            en: "Brand and market diagnosis: where Subway sits today, where it can grow in Egypt, and the seasonal moments worth a campaign (Ramadan, back to school, summer).",
+          },
+          {
+            ar: "خمس شرائح جمهور (جيل Z، الموظفين، العائلات، الجيم، طلبة الجامعات) ودور كل واحدة في الخطة.",
+            en: "Five audience segments (Gen Z, working professionals, families, the gym crowd, university students) and the role each one plays in the plan.",
+          },
+          {
+            ar: "تحليل المنافسة وSWOT: مقابل السلاسل العالمية، الشاورما والكشري، وشركات الأكل الصحي.",
+            en: "Competitive analysis and SWOT: against global chains, against shawarma and koshary, and against healthy-eating startups.",
+          },
+          {
+            ar: "رحلة العميل والقنوات من الوعي للترشيح والشراء والولاء والتوصية.",
+            en: "The customer journey and channel strategy, from awareness through consideration, purchase, loyalty and advocacy.",
+          },
+          {
+            ar: "تفعيلات على الأرض: Build Battle بين فرق الجامعات، Mood Wall في المولات، وأفكار جيريلا زي «مين قرر ده؟» ومقابلات الشارع.",
+            en: "On-ground activations: a Build Battle between university teams, a Mood Wall in malls, and guerrilla ideas like 'Who decided this?' plus street interviews.",
+          },
+          {
+            ar: "توزيع الميزانية: 40% ديجيتال مدفوع، 25% أوه أوه وتفعيلات، 20% مؤثرين، 15% عروض وولاء.",
+            en: "The budget split: 40% paid digital, 25% out-of-home and activations, 20% influencers, 15% promotions and loyalty.",
+          },
+          {
+            ar: "خطة المؤثرين والعروض: ساندويتشات بتوقيع المؤثرين، عرض الطلبة، وأوفر أول طلب من التطبيق، وفلاتر AR على تيك توك.",
+            en: "The influencer and offers plan: creator signature subs, a student deal, a first-order app offer, and AR filters on TikTok.",
+          },
+          {
+            ar: "مؤشرات أداء وخطة تنفيذ 90 يوم على 6 مراحل، من التيزر لحد فيلم الـrecap.",
+            en: "KPIs and a 90-day rollout in six phases, from teaser to the recap film.",
+          },
+        ],
+      },
+      {
+        label: { ar: "النتيجة", en: "What came out of it" },
+        result: true,
+        text: {
+          ar: "دراسة حالة حملة مكتملة: استراتيجية وفكرة وخطة تنفيذ، مكتوبة في أغسطس 2026. الحملة نفسها ماتنفذتش، فأرقام الـKPI اللي في الدراسة أهداف مخططة لـ90 يوم، مش نتائج محققة.",
+          en: "A completed campaign case study: strategy, creative idea and a 90-day execution plan, written in August 2026. The campaign itself was not run, so the KPI numbers in the study are planned 90-day targets, not measured results.",
+        },
+      },
+    ],
+  },
+
+  juhayna: {
+    image: "assets/projects/juhayna.jpg",
+    tag: { ar: "حملة صيف 2026 (دبلومة التسويق)", en: "Summer 2026 campaign (marketing diploma)" },
+    title: { ar: "جهينة كلاسيك: «صيفك أحلى مع جهينة كلاسيك»", en: "Juhayna Classic: your summer, sweeter" },
+    blocks: [
+      {
+        label: { ar: "الموقف", en: "The situation" },
+        text: {
+          ar: "مشروع تخرج دبلومة التسويق في كريتيفا الزقازيق: حملة صيف لجهينة كلاسيك. التحدي إن رف العصائر في الصيف مليان اختيارات، والقرار بيتاخد في ثانية: إيه اللي هيبرد، وطعمه طبيعي، ويرضي كل الأسرة في نفس الوقت.",
+          en: "The capstone project of the marketing diploma at Creativa Zagazig: a summer campaign for Juhayna Classic. The challenge is that the summer juice shelf is crowded and the decision takes a second: what is cold, tastes natural, and works for the whole family at once.",
+        },
+      },
+      {
+        label: { ar: "الإنسايت", en: "The insight" },
+        text: {
+          ar: "في الصيف بدوّر على عصير بارد بطعم طبيعي يناسب كل الأسرة.",
+          en: "In summer I look for a cold juice that tastes natural and suits the whole family.",
+        },
+      },
+      {
+        label: { ar: "الفكرة", en: "The idea" },
+        text: {
+          ar: "«جهينة غير مودك»: الباكيت نفسه بقى شخصية في مواقف الصيف — على الموج، على كرسي حمام السباحة، في رحلة بالاسكوتر، وعلى مكتب الشغل — والرسالة إن انتعاش طبيعي بيغيّر مود اليوم. الخطوط اللي اتبنى عليها الكرييتف: «غير مودك»، Drink Cool Live Fresh، Summer Buddies، «جرّبها وشوف الفرق»، «طاقة يومك من كل خير».",
+          en: "Juhayna changes your mood: the pack itself becomes a character in summer situations, on the waves, on a pool lounger, on a scooter road trip, at a desk, and the message is that a natural refresh changes the mood of the day. The lines the creative was built on: Ghayer Moodak, Drink Cool Live Fresh, Summer Buddies, try it and taste the difference, and your daily energy from every good thing.",
+        },
+      },
+      {
+        label: { ar: "اللي عملته", en: "What I did" },
+        items: [
+          {
+            ar: "البريف والإنسايت والرسالة الأساسية، والشعار: «انتعاش طبيعي.. طول صيف».",
+            en: "The brief, the insight and the core message, with the line natural refreshment all summer long.",
+          },
+          {
+            ar: "الفكرة الإبداعية، وخطة القنوات والتفعيلات: من السوشيال ميديا للتجارة الإلكترونية، POSM في المحلات، وDOOH.",
+            en: "The creative idea, plus the channel and activation plan: social, e-commerce, in-store POSM and digital out-of-home.",
+          },
+          {
+            ar: "تنفيذ الكرييتف البصري: ديك من 15 كرييتف مولّد بالذكاء الاصطناعي، فيه كرييتف بصيغة بوست إنستجرام بالكابشن، وكرييتف بانرات أفقية، وكرييتف بأبعاد أوه أوه.",
+            en: "Produced the visuals: a 15-piece deck generated with AI image tools, including an Instagram post with its caption, horizontal banner crops, and out-of-home formats.",
+          },
+        ],
+      },
+      {
+        label: { ar: "النتيجة", en: "What came out of it" },
+        result: true,
+        text: {
+          ar: "مشروع تخرج الدبلومة: ديك كرييتف من 15 لقطة مع خطة القنوات. اتعمل كتطبيق دراسي وماتنفذش على جهينة، فمفيش نتائج حملة أقدر أقولها.",
+          en: "The diploma capstone: a 15-piece creative deck with the channel plan. It was coursework, not a campaign run for Juhayna, so there are no campaign results to report.",
+        },
+      },
+    ],
+  },
+
+  reaya: {
+    image: "assets/projects/reaya.jpg",
+    tag: { ar: "منصة رعاية صحية (قيد الإطلاق)", en: "Healthcare platform (pre-launch)" },
+    title: { ar: "رعاية: منصة رعاية صحية منزلية", en: "Reaya: home healthcare platform" },
+    blocks: [
+      {
+        label: { ar: "الموقف", en: "The situation" },
+        text: {
+          ar: "رعاية منصة مصرية للرعاية الصحية المنزلية: تمريض منزلي، رعاية كبار السن، متابعة مرضى، وعلاج طبيعي، بحجز أونلاين. وقت الشغل عليها كانت لسه قبل الإطلاق، والمطلوب كان حاجتين في نفس الوقت: تعرّف الناس بالمنصة، وتجيب ممرضين وأخصائيين علاج طبيعي يسجلوا كمقدمي خدمة.",
+          en: "Reaya is an Egyptian home-healthcare platform: home nursing, elderly care, patient follow-up and home physiotherapy, booked online. When I worked on it the platform had not launched yet, and the job was two things at once: introduce it to patients, and bring in nurses and physiotherapists to join as early providers.",
+        },
+      },
+      {
+        label: { ar: "الفكرة", en: "The idea" },
+        text: {
+          ar: "التموضع: «رعايتك الصحية لحد باب بيتك»، ورعاية مكمّلة للدكتور مش بديل عنه. والرسالة التانية لمقدمي الخدمة: كن من أول المنضمين، بشهادات وتصديق نقابة.",
+          en: "The positioning: your healthcare, delivered to your door, care that supports the doctor rather than replacing them. The second message, for providers: be one of the first to join, with verified certificates and syndicate registration.",
+        },
+      },
+      {
+        label: { ar: "اللي عملته", en: "What I did" },
+        items: [
+          {
+            ar: "سكربت الإعلان التشويقي: «قريباً» + دعوة مقدمي الخدمة للانضمام.",
+            en: "The teaser script: coming soon, plus the call for providers to join.",
+          },
+          {
+            ar: "التعليق الصوتي بصوت مصري هادي، والإعلان المتحرك اللي الموشن فيه متزامن مع الصوت.",
+            en: "The voiceover in a calm Egyptian voice, and the motion ad with the motion synced to it.",
+          },
+          {
+            ar: "محتوى الإطلاق للسوشيال ميديا: الكابشن والهاشتاجات.",
+            en: "Launch social content: the caption and hashtags.",
+          },
+          {
+            ar: "إجابات جاهزة للأسئلة المتكررة: إزاي تحجز، شروط الانضمام، والتغطية.",
+            en: "Ready answers to the recurring questions: how to book, joining requirements, and coverage.",
+          },
+        ],
+      },
+      {
+        label: { ar: "النتيجة", en: "What came out of it" },
+        result: true,
+        text: {
+          ar: "المنصة كانت لسه قبل الإطلاق في ديسمبر 2026. المحتوى اتعمل واتسلّم للمراجعة، ومفيش حملة اتنشرت ومفيش نتائج. اللي موجود هو الأصول الجاهزة للإطلاق.",
+          en: "The platform was still pre-launch as of December 2026. The content was produced and handed over for review; no campaign has been published and there are no results. What exists is the launch material, ready.",
+        },
+      },
+    ],
+  },
+
+  carak: {
+    image: "assets/projects/carak.jpg",
+    tag: { ar: "سوق سيارات (قيد التأسيس)", en: "Auto marketplace (in progress)" },
+    title: { ar: "كارك: سوق قطع غيار وخدمات السيارات", en: "CARAK: auto parts and services marketplace" },
+    blocks: [
+      {
+        label: { ar: "الموقف", en: "The situation" },
+        text: {
+          ar: "فكرة مشروع: سوق أونلاين لقطع غيار السيارات، والصيانة، والطوارئ والونش في مصر. الهدف إن الواحد يلاقي مكان واحد بدل ما يدور على قطعة غيار أو صنايعي أو ونش في لحظة احتياج.",
+          en: "A venture idea: an online marketplace for car parts, maintenance, roadside help and towing in Egypt. The aim is one place instead of hunting for a part, a mechanic or a tow truck in the moment you need one.",
+        },
+      },
+      {
+        label: { ar: "الفكرة", en: "The idea" },
+        text: {
+          ar: "«كل ما تحتاجه لسيارتك في مكان واحد»: قطع غيار، خدمات، وشحن لكل المحافظات، بموقع خاص بالعلامة.",
+          en: "Everything your car needs in one place: parts, services and shipping to every governorate, with the brand's own website.",
+        },
+      },
+      {
+        label: { ar: "اللي عملته", en: "What I did" },
+        items: [
+          {
+            ar: "دراسة سوق وتحليل استراتيجي كامل في لوحة تفاعلية: PESTEL، تحليل بورتر، TAM/SAM/SOM، SWOT/TOWS، خارطة طريق، ومحاكي مالي.",
+            en: "A full market study and strategic analysis in an interactive dashboard: PESTEL, Porter's five forces, TAM/SAM/SOM, SWOT/TOWS, a roadmap and a financial simulator.",
+          },
+          {
+            ar: "تصميم الموقع وبناء صفحة الهيرو والموشن بتاعها.",
+            en: "Designed the website and built its hero section and motion.",
+          },
+          {
+            ar: "خطة الإطلاق الأولية على القاهرة والجيزة.",
+            en: "The initial launch plan for Cairo and Giza.",
+          },
+        ],
+      },
+      {
+        label: { ar: "النتيجة", en: "What came out of it" },
+        result: true,
+        text: {
+          ar: "الدراسة والموقع موجودين، والمشروع لسه في مرحلة التأسيس: مفيش إطلاق، ولا تمويل، ولا عملاء. والدراسة نفسها فيها خانة تمويل فاضية لأن مفيش رقم محدد.",
+          en: "The study and the website exist, and the venture is still being formed: no launch, no funding, no customers. The study leaves the funding figure blank because no number has been set.",
+        },
+      },
+    ],
+  },
+};
+
+const projectPanelEl = document.getElementById("project-panel");
+const projectPanelBackdropEl = document.getElementById("project-panel-backdrop");
+const projectPanelCloseBtn = document.getElementById("project-panel-close");
+const projectPanelScrollEl = document.getElementById("project-panel-scroll");
+const projectPanelImgEl = document.getElementById("project-panel-img");
+const projectPanelTagEl = document.getElementById("project-panel-tag");
+const projectPanelTitleEl = document.getElementById("project-panel-title");
+const projectPanelContentEl = document.getElementById("project-panel-content");
+
+let openProjectId = null;
+let projectPanelTrigger = null;
+let projectPanelCloseTimer = null;
+
+function renderProjectPanel(projectId) {
+  const data = PROJECT_DETAILS[projectId];
+  if (!data || !projectPanelEl) return;
+
+  projectPanelImgEl.src = data.image;
+  projectPanelImgEl.alt = getLocalizedText(data.title);
+  projectPanelTagEl.textContent = getLocalizedText(data.tag);
+  projectPanelTitleEl.textContent = getLocalizedText(data.title);
+  projectPanelContentEl.innerHTML = data.blocks
+    .map((block) => {
+      const body = block.items
+        ? `<ul>${block.items.map((item) => `<li>${getLocalizedText(item)}</li>`).join("")}</ul>`
+        : `<p>${getLocalizedText(block.text)}</p>`;
+      return `<section class="pp-block${block.result ? " pp-block-result" : ""}"><h3>${getLocalizedText(block.label)}</h3>${body}</section>`;
+    })
+    .join("");
+}
+
+function openProjectPanel(projectId, triggerEl) {
+  const data = PROJECT_DETAILS[projectId];
+  if (!data || !projectPanelEl) return;
+
+  if (projectPanelCloseTimer) {
+    window.clearTimeout(projectPanelCloseTimer);
+    projectPanelCloseTimer = null;
+  }
+
+  openProjectId = projectId;
+  projectPanelTrigger = triggerEl || document.activeElement;
+  renderProjectPanel(projectId);
+  projectPanelEl.hidden = false;
+  if (projectPanelScrollEl) projectPanelScrollEl.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+
+  window.requestAnimationFrame(() => {
+    projectPanelEl.classList.add("is-open");
+    if (projectPanelCloseBtn) projectPanelCloseBtn.focus({ preventScroll: true });
+  });
+}
+
+function closeProjectPanel() {
+  if (!projectPanelEl || projectPanelEl.hidden || !projectPanelEl.classList.contains("is-open")) return;
+
+  projectPanelEl.classList.remove("is-open");
+  openProjectId = null;
+  if (!lightboxEl || lightboxEl.hidden) document.body.style.overflow = "";
+
+  projectPanelCloseTimer = window.setTimeout(() => {
+    projectPanelEl.hidden = true;
+    if (projectPanelTrigger && typeof projectPanelTrigger.focus === "function") {
+      projectPanelTrigger.focus({ preventScroll: true });
+    }
+    projectPanelTrigger = null;
+    projectPanelCloseTimer = null;
+  }, 280);
+}
+
+const projectsGridEl = document.getElementById("projects-grid");
+
+if (projectsGridEl) {
+  projectsGridEl.addEventListener("click", (event) => {
+    const trigger = event.target.closest("[data-project-id]");
+    if (!trigger || !projectsGridEl.contains(trigger)) return;
+    event.preventDefault();
+    openProjectPanel(trigger.getAttribute("data-project-id"), trigger);
+  });
+}
+
+if (projectPanelBackdropEl) projectPanelBackdropEl.addEventListener("click", closeProjectPanel);
+if (projectPanelCloseBtn) projectPanelCloseBtn.addEventListener("click", closeProjectPanel);
+
+if (projectPanelEl) {
+  projectPanelEl.addEventListener("keydown", (event) => {
+    if (event.key !== "Tab") return;
+    const focusables = projectPanelEl.querySelectorAll(
+      'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+    );
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+}
+
+/* =========================================================
+   Scroll Reveals (per element, so long sections keep animating)
+   ========================================================= */
+let revealObserver = null;
+
+function ensureRevealObserver() {
+  if (revealObserver) return;
+  if (typeof IntersectionObserver === "undefined") return;
+
+  revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        revealObserver.unobserve(el);
+        if (typeof gsap === "undefined") {
+          el.style.opacity = "";
+          el.style.transform = "";
+          return;
+        }
+        const delay = Number(el.dataset.revealDelay || 0);
+        gsap.to(el, {
+          y: 0,
+          opacity: 1,
+          duration: 0.55,
+          delay: delay,
+          ease: "power2.out",
+          clearProps: "transform,opacity",
+          overwrite: "auto",
+        });
+      });
+    },
+    { rootMargin: "0px 0px -12% 0px", threshold: 0.05 }
+  );
+}
+
+function observeReveals(root) {
+  if (prefersReducedMotion) return;
+  if (typeof gsap === "undefined") return;
+  ensureRevealObserver();
+  if (!revealObserver) return;
+
+  const scope = root && root.querySelectorAll ? root : document;
+  const nodes = [];
+  if (scope !== document && scope.classList && scope.classList.contains("card")) nodes.push(scope);
+  scope.querySelectorAll(".card").forEach((el) => nodes.push(el));
+
+  nodes.forEach((el) => {
+    if (el.dataset.revealReady === "1") return;
+    if (!el.closest(".reveal-section")) return;
+    if (el.closest("[hidden]")) return;
+    el.dataset.revealReady = "1";
+
+    const siblings = el.parentElement
+      ? Array.from(el.parentElement.children).filter((child) => child.classList.contains("card"))
+      : [];
+    const index = siblings.indexOf(el);
+    el.dataset.revealDelay = String(Math.max(0, index % 3) * 0.06);
+
+    gsap.set(el, { y: 26, opacity: 0 });
+    revealObserver.observe(el);
+  });
 }
 
 /* =========================================================
@@ -2750,7 +2971,6 @@ if (customColors) {
 
 applyLanguage(currentLang);
 bindTiltToCards(document.querySelectorAll(".tilt-card"));
-initHero3D();
 initSkillsSphere();
 initDesktopInteractions();
 initProjectFilters();
@@ -2872,4 +3092,4 @@ function initHeroProfileMotion() {
 initUploadPanel();
 initPortfolioData();
 initHeroProfileMotion();
-hideIntroLoader();
+showHeroEntrance();

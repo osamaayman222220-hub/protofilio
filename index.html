@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add("js-motion");</script>
   <title>أسامة أيمن شعبان | التسويق الرقمي</title>
   <meta name="description" content="الموقع الشخصي لأسامة أيمن شعبان — طالب بالفرقة الرابعة، إدارة أعمال، جامعة الزقازيق، متخصص في التسويق الرقمي ومهتم بالموارد البشرية." />
   <link rel="canonical" href="https://osamaayman222220-hub.github.io/protofilio/" />
@@ -33,18 +34,6 @@
 <body>
   <!-- Scroll Progress Bar -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-  <!-- Intro Loader -->
-  <div class="intro-loader" id="intro-loader" aria-hidden="true">
-    <div class="loader-inner">
-      <div class="loader-ring"></div>
-      <span class="loader-initials">OA</span>
-    </div>
-  </div>
-
-  <!-- Custom Cursor (Desktop Only) -->
-  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
-  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
 
   <!-- Skip to content link for accessibility -->
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">تخطى إلى المحتوى</a>
@@ -91,11 +80,13 @@
     </div>
   </header>
 
+  <!-- Mobile menu backdrop -->
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
 
   <main id="main-content">
     <!-- 2. Hero Section -->
     <section class="hero section" id="hero">
-      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
       <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
       <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
       <div class="container hero-grid">
@@ -115,7 +106,7 @@
           </p>
 
           <p class="hero-tagline hero-anim" data-i18n="heroTagline">
-            أبني حضورًا رقميًا مؤثرًا يجمع بين الإبداع، الإعلانات المدفوعة، وتحليل البيانات، مع شغف ثانوي بإدارة الموارد البشرية.
+            أبني حضورًا رقميًا مؤثرًا يجمع بين الإبداع، الإعلانات المدفوعة، وتحليل البيانات، مع شغف ثانوي بإدارة الموارد البشرية وإدارة المشروعات والمخاطر.
           </p>
 
           <div class="hero-actions hero-anim">
@@ -187,7 +178,7 @@
               أنا أسامة أيمن شعبان، طالب بالفرقة الرابعة بكلية التجارة — شعبة إدارة الأعمال بجامعة الزقازيق. خلال دراستي في إدارة الأعمال، اكتسبت أساسًا قويًا في التخطيط الاستراتيجي، سلوك المستهلك، وإدارة المؤسسات، مما ساعدني على فهم كيفية ارتباط التسويق بأهداف الأعمال الشاملة.
             </p>
             <p data-i18n="aboutText2">
-              ينصب تركيزي الأساسي على مجال التسويق الرقمي؛ بدءًا من إدارة صفحات التواصل الاجتماعي وكتابة المحتوى الإبداعي، وصولًا إلى إعداد الحملات الإعلانية المدفوعة وتحليل البيانات لتحسين الأداء. وإلى جانب ذلك، أمتلك اهتمامًا ثانويًا بمجال الموارد البشرية (HR) وفهم كيفية استقطاب المواهب وبناء بيئة عمل منتجة.
+              ينصب تركيزي الأساسي على مجال التسويق الرقمي؛ بدءًا من إدارة صفحات التواصل الاجتماعي وكتابة المحتوى الإبداعي، وصولًا إلى إعداد الحملات الإعلانية المدفوعة وتحليل البيانات لتحسين الأداء. وإلى جانب ذلك، أمتلك اهتمامًا ثانويًا بمجال الموارد البشرية (HR) وفهم كيفية استقطاب المواهب وبناء بيئة عمل منتجة، واهتمامًا بإدارة المشروعات وإدارة المخاطر: تخطيط المشروع، متابعة التنفيذ، وتحديد المخاطر قبل ما تتحول لمشكلة.
             </p>
             <p data-i18n="aboutText3">
               هدفي المهني الحالي هو الانضمام إلى فريق عمل عبر فرصة تدريب عملي (Internship) أو وظيفتي الأولى، بالإضافة إلى تنفيذ مشاريع عمل حر (Freelance) أساعد من خلالها الشركات والعلامات التجارية على بناء حضور رقمي فعّال وتحقيق نمو حقيقي ومستدام.
@@ -204,7 +195,7 @@
             <article class="card highlight-card">
               <span class="highlight-label" data-i18n="aboutFocusLabel">التركيز الأساسي</span>
               <h3 data-i18n="aboutFocusValue">التسويق الرقمي (Digital Marketing)</h3>
-              <p data-i18n="aboutFocusSub">اهتمام ثانوي: الموارد البشرية (HR)</p>
+              <p data-i18n="aboutFocusSub">اهتمامات ثانوية: الموارد البشرية، إدارة المشروعات والمخاطر</p>
             </article>
 
             <article class="card highlight-card">
@@ -436,7 +427,7 @@
               <span class="badge" data-i18n="edu2Badge">دراسة ذاتية وتدريب</span>
               <span class="timeline-date" data-i18n="edu2Date">مستمر</span>
             </div>
-            <h3 data-i18n="edu2Title">تطوير مستمر في التسويق الرقمي والموارد البشرية</h3>
+            <h3 data-i18n="edu2Title">تطوير مستمر في التسويق الرقمي والموارد البشرية وإدارة المشروعات</h3>
             <p data-i18n="edu2Desc">تطبيق عملي من خلال الدورات التدريبية، المشاريع الجامعية، ومتابعة أحدث ممارسات التسويق الرقمي وتحليل الأداء.</p>
           </article>
         </div>
@@ -521,7 +512,7 @@
           <h2 class="section-title split-words" data-i18n="projTitle">نماذج من الأعمال والتطبيقات</h2>
         </div>
 
-        <div class="projects-grid" id="projects-grid">          <article class="card project-card tilt-card" data-category="campaign">
+        <div class="projects-grid" id="projects-grid">          <article class="card project-card tilt-card" data-category="campaign" data-project-id="subway">
             <div class="project-top">
               <div class="project-thumb"><img src="assets/projects/subway.jpg" alt="صب واي مصر: حملة «Made My Way»" loading="lazy" width="1120" height="630" /></div>
               <span class="badge">مفهوم حملة متكاملة (2026)</span>
@@ -534,8 +525,12 @@
                 <dd>الاستراتيجية والفكرة الإبداعية وخطة التنفيذ: تشخيص العلامة والسوق، الشرائح الخمسة، رحلة العميل والقنوات، تفعيلات الجامعات والمولات، تقسيم الميزانية وخطة 90 يوم.</dd>
               </div>
             </dl>
+                      <button type="button" class="project-open" data-project-id="subway">
+              <span>اعرف الحالة كاملة</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
           </article>
-          <article class="card project-card tilt-card" data-category="campaign">
+          <article class="card project-card tilt-card" data-category="campaign" data-project-id="juhayna">
             <div class="project-top">
               <div class="project-thumb"><img src="assets/projects/juhayna.jpg" alt="جهينة كلاسيك: «صيفك أحلى مع جهينة كلاسيك»" loading="lazy" width="1120" height="630" /></div>
               <span class="badge">حملة صيف 2026 (دبلومة التسويق)</span>
@@ -548,8 +543,12 @@
                 <dd>إعداد البريف والاستراتيجية، الفكرة الإبداعية، خطة القنوات والتفعيلات، وتنفيذ الكرييتف البصري بتوليد الصور بالذكاء الاصطناعي، كمشروع تخرج دبلومة التسويق في كريتيفا الزقازيق.</dd>
               </div>
             </dl>
+                      <button type="button" class="project-open" data-project-id="juhayna">
+              <span>اعرف الحالة كاملة</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
           </article>
-          <article class="card project-card tilt-card" data-category="healthcare">
+          <article class="card project-card tilt-card" data-category="healthcare" data-project-id="reaya">
             <div class="project-top">
               <div class="project-thumb"><img src="assets/projects/reaya.jpg" alt="رعاية: منصة رعاية صحية منزلية" loading="lazy" width="1120" height="630" /></div>
               <span class="badge">منصة رعاية صحية (قيد الإطلاق)</span>
@@ -562,8 +561,12 @@
                 <dd>إعداد محتوى الإطلاق: سكربت الإعلان التشويقي، التعليق الصوتي، والإعلان المتحرك، ومحتوى السوشيال ميديا للإطلاق.</dd>
               </div>
             </dl>
+                      <button type="button" class="project-open" data-project-id="reaya">
+              <span>اعرف الحالة كاملة</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
           </article>
-          <article class="card project-card tilt-card" data-category="automotive">
+          <article class="card project-card tilt-card" data-category="automotive" data-project-id="carak">
             <div class="project-top">
               <div class="project-thumb"><img src="assets/projects/carak.jpg" alt="كارك: سوق قطع غيار وخدمات السيارات" loading="lazy" width="1120" height="630" /></div>
               <span class="badge">سوق سيارات (قيد التأسيس)</span>
@@ -576,19 +579,10 @@
                 <dd>إعداد دراسة السوق والتحليل الاستراتيجي (PESTEL، تحليل بورتر، TAM/SAM/SOM، SWOT/TOWS، خطة تنفيذ ومحاكي مالي) في لوحة تفاعلية، وتصميم الموقع.</dd>
               </div>
             </dl>
-          </article>
-          <article class="card project-card tilt-card" data-category="ecommerce">
-            <div class="project-top">
-              <span class="badge">تجارة إلكترونية 2025</span>
-              <h3>PEKO: متجر ملابس إلكتروني</h3>
-              <p class="project-desc">متجر إلكتروني من صفحة واحدة لماركة ملابس، مبني بـ HTML وJavaScript: أكثر من 45 منتج، فلترة أقسام، سلة، مفضلة، أكواد خصم، وضع ليلي، وتجربة شراء كاملة.</p>
-            </div>
-            <dl class="project-details">
-              <div>
-                <dt>دوري في المشروع</dt>
-                <dd>التصميم والتطوير بالكامل.</dd>
-              </div>
-            </dl>
+                      <button type="button" class="project-open" data-project-id="carak">
+              <span>اعرف الحالة كاملة</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
           </article>
         </div>
       </div>
@@ -627,7 +621,7 @@
               <span data-i18n="faq1Q">ما نوع الفرص التي تبحث عنها حاليًا؟</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-answer" hidden>
+            <div class="faq-answer">
               <p data-i18n="faq1A">أبحث حاليًا عن فرصة تدريب عملي (Internship)، أو وظيفتي الأولى في مجال التسويق الرقمي (أو الموارد البشرية)، بالإضافة إلى مشاريع العمل الحر.</p>
             </div>
           </article>
@@ -637,7 +631,7 @@
               <span data-i18n="faq2Q">ما الخدمات التي يمكنك تقديمها في مشاريع العمل الحر؟</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-answer" hidden>
+            <div class="faq-answer">
               <p data-i18n="faq2A">أقدم خدمات إدارة منصات التواصل الاجتماعي، إعداد الحملات الإعلانية المدفوعة، كتابة المحتوى التسويقي، وتحسين محركات البحث وتحليل البيانات.</p>
             </div>
           </article>
@@ -647,7 +641,7 @@
               <span data-i18n="faq3Q">هل يمكنك العمل عن بُعد (Remote) أم في مقر الشركة؟</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-answer" hidden>
+            <div class="faq-answer">
               <p data-i18n="faq3A">أنا مرن للعمل عن بُعد (Remote)، أو بنظام العمل الهجين (Hybrid)، أو من مقر الشركة حسب طبيعة الفرصة وموقعها.</p>
             </div>
           </article>
@@ -657,7 +651,7 @@
               <span data-i18n="faq4Q">كيف تتابع أداء الحملات التسويقية وتقيس نجاحها؟</span>
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
-            <div class="faq-answer" hidden>
+            <div class="faq-answer">
               <p data-i18n="faq4A">أعتمد على تحديد مؤشرات أداء واضحة (KPIs) قبل الإطلاق، ثم متابعة التفاعل والوصول والتحويلات لتحسين النتائج باستمرار.</p>
             </div>
           </article>
@@ -796,6 +790,29 @@
       <p data-i18n="footerCopy">© 2026 أسامة أيمن شعبان. جميع الحقوق محفوظة.</p>
     </div>
   </footer>
+
+  <!-- Project Detail Panel -->
+  <div class="project-panel" id="project-panel" role="dialog" aria-modal="true" aria-labelledby="project-panel-title" hidden>
+    <div class="project-panel-backdrop" id="project-panel-backdrop"></div>
+    <div class="project-panel-shell" role="document">
+      <button type="button" class="project-panel-close" id="project-panel-close" aria-label="Close project details">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="project-panel-scroll" id="project-panel-scroll">
+        <div class="project-panel-hero">
+          <img id="project-panel-img" src="" alt="" />
+        </div>
+        <div class="project-panel-body">
+          <span class="badge" id="project-panel-tag"></span>
+          <h2 id="project-panel-title"></h2>
+          <div id="project-panel-content"></div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Certificate Lightbox Modal -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>

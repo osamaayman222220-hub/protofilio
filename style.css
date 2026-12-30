@@ -1,4 +1,51 @@
 /* =========================================================
+   Typography — self-hosted IBM Plex Sans Arabic / IBM Plex Sans
+   Arabic: static instances (300/400/500/600), arabic subset only.
+   Latin: one variable file (100-700), latin subset.
+   Arabic characters resolve to the Arabic face, Latin to Plex Sans.
+   ========================================================= */
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("assets/fonts/plex-arabic-300.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/plex-arabic-400.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/plex-arabic-500.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/plex-arabic-600.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("assets/fonts/plex-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* =========================================================
    CSS Variables & Themes
    Default: blue-black | Others: blue-white, purple-black
    ========================================================= */
@@ -95,14 +142,14 @@ html {
 body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
-  font-family: "Cairo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.7;
   overflow-x: clip;
   transition: background-color 0.35s ease, color 0.35s ease, opacity 0.2s ease;
 }
 
 html[dir="ltr"] body {
-  font-family: "Plus Jakarta Sans", "Cairo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 body.is-switching main {
@@ -155,7 +202,7 @@ button {
   border-radius: 0.5rem;
   background: var(--accent-primary);
   color: var(--accent-contrast);
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .skip-link:focus {
@@ -187,7 +234,7 @@ button {
   display: inline-block;
   margin-bottom: 0.5rem;
   font-size: 0.875rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--accent-primary);
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -195,7 +242,7 @@ button {
 
 .section-title {
   font-size: clamp(1.7rem, 4vw, 2.5rem);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.25;
   color: var(--text-primary);
 }
@@ -281,7 +328,7 @@ html[dir="rtl"] .scroll-progress {
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
-  font-weight: 800;
+  font-weight: 600;
   font-size: 1.05rem;
   flex-shrink: 0;
 }
@@ -295,7 +342,7 @@ html[dir="rtl"] .scroll-progress {
   background: var(--gradient-accent);
   color: var(--accent-contrast);
   font-size: 0.9rem;
-  font-weight: 900;
+  font-weight: 500;
 }
 
 .nav-links {
@@ -319,7 +366,7 @@ html[dir="rtl"] .scroll-progress {
 
 .nav-links a {
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--text-secondary);
   transition: color 0.2s ease;
 }
@@ -343,7 +390,7 @@ html[dir="rtl"] .scroll-progress {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
   font-size: 0.85rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--text-primary);
   transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
@@ -478,7 +525,7 @@ html[dir="rtl"] .scroll-progress {
   gap: 0.5rem;
   padding: 0.85rem 1.6rem;
   border-radius: 0.8rem;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.98rem;
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
@@ -570,7 +617,7 @@ html[dir="rtl"] .scroll-progress {
   border: 1px solid var(--border-hover);
   color: var(--text-primary);
   font-size: 0.875rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .status-dot {
@@ -586,20 +633,20 @@ html[dir="rtl"] .scroll-progress {
   flex-direction: column;
   gap: 0.2rem;
   font-size: clamp(2.4rem, 8vw, 4.75rem);
-  font-weight: 900;
+  font-weight: 500;
   line-height: 1.15;
   margin-bottom: 1.1rem;
 }
 
 .hero-greeting {
   font-size: clamp(1.15rem, 3vw, 1.5rem);
-  font-weight: 700;
+  font-weight: 500;
   color: var(--text-secondary);
 }
 
 .hero-role {
   font-size: clamp(1.05rem, 2.5vw, 1.35rem);
-  font-weight: 700;
+  font-weight: 500;
   color: var(--text-primary);
   margin-bottom: 0.85rem;
 }
@@ -651,7 +698,7 @@ html[dir="rtl"] .scroll-progress {
   background-color: var(--accent-soft);
   color: var(--accent-primary);
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 /* About */
@@ -663,7 +710,7 @@ html[dir="rtl"] .scroll-progress {
 
 .about-main h3 {
   font-size: 1.25rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.85rem;
 }
 
@@ -684,14 +731,14 @@ html[dir="rtl"] .scroll-progress {
 .highlight-label {
   display: inline-block;
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--accent-primary);
   margin-bottom: 0.35rem;
 }
 
 .highlight-card h3 {
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.25rem;
 }
 
@@ -727,7 +774,7 @@ html[dir="rtl"] .scroll-progress {
 
 .skill-card h3 {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.5rem;
 }
 
@@ -753,7 +800,7 @@ html[dir="rtl"] .scroll-progress {
 
 .sphere-header h3 {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .skills-sphere-wrap {
@@ -795,7 +842,7 @@ html[dir="rtl"] .scroll-progress {
   border: 1px solid var(--border-hover);
   color: var(--text-primary);
   font-size: 0.82rem;
-  font-weight: 700;
+  font-weight: 500;
   white-space: nowrap;
   pointer-events: none;
   will-change: transform, opacity;
@@ -875,12 +922,12 @@ html[dir="rtl"] .scroll-progress {
 .timeline-date {
   font-size: 0.88rem;
   color: var(--text-muted);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .timeline-item h3 {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.5rem;
 }
 
@@ -904,7 +951,7 @@ html[dir="rtl"] .scroll-progress {
   border: 1px solid var(--border-color);
   color: var(--text-secondary);
   font-size: 0.9rem;
-  font-weight: 700;
+  font-weight: 500;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -939,7 +986,7 @@ html[dir="rtl"] .scroll-progress {
 
 .project-top h3 {
   font-size: 1.2rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-block: 0.75rem 0.5rem;
 }
 
@@ -957,7 +1004,7 @@ html[dir="rtl"] .scroll-progress {
 
 .project-details dt {
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--accent-primary);
 }
 
@@ -983,7 +1030,7 @@ html[dir="rtl"] .scroll-progress {
   color: var(--text-primary);
   font-family: inherit;
   font-size: 0.86rem;
-  font-weight: 700;
+  font-weight: 500;
   transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -1050,7 +1097,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .certificate-info h3 {
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.25rem;
 }
 
@@ -1071,7 +1118,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .cv-text h2 {
   font-size: clamp(1.35rem, 3vw, 1.9rem);
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.45rem;
 }
 
@@ -1106,7 +1153,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .contact-card h3 {
   font-size: 1.1rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .contact-card p {
@@ -1208,7 +1255,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .lightbox-caption h3 {
   font-size: 1.1rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .lightbox-caption p {
@@ -1304,7 +1351,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 .project-panel-body h2 {
   margin-block: 0.65rem 0.35rem;
   font-size: clamp(1.25rem, 3.4vw, 1.75rem);
-  font-weight: 800;
+  font-weight: 600;
   line-height: 1.35;
   color: var(--text-primary);
 }
@@ -1316,7 +1363,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 .pp-block h3 {
   margin-bottom: 0.5rem;
   font-size: 0.78rem;
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.07em;
   text-transform: uppercase;
   color: var(--accent-primary);
@@ -1518,7 +1565,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .color-panel-header h2 {
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .color-panel-close {
@@ -1543,7 +1590,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   flex-direction: column;
   gap: 0.35rem;
   font-size: 0.82rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--text-secondary);
 }
 
@@ -1559,7 +1606,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .contrast-status {
   font-size: 0.8rem;
-  font-weight: 700;
+  font-weight: 500;
   padding: 0.5rem 0.7rem;
   border-radius: 0.55rem;
   background-color: var(--bg-secondary);
@@ -1592,7 +1639,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 .service-card h3,
 .process-card h3 {
   font-size: 1.12rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.5rem;
 }
 
@@ -1605,7 +1652,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 .process-step {
   display: inline-block;
   font-size: 1.75rem;
-  font-weight: 900;
+  font-weight: 500;
   line-height: 1;
   margin-bottom: 0.75rem;
   background: var(--gradient-accent);
@@ -1628,7 +1675,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   border-radius: 999px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.92rem;
   color: var(--text-primary);
 }
@@ -1662,7 +1709,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   padding: 1.25rem 1.4rem;
   text-align: start;
   font-size: 1.05rem;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--text-primary);
 }
 
@@ -1724,7 +1771,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .contact-card-link h3 {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .contact-card-link p {
@@ -1741,7 +1788,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   border: 1px solid var(--border-color);
   color: var(--accent-primary);
   font-size: 0.84rem;
-  font-weight: 700;
+  font-weight: 500;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
@@ -1763,7 +1810,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .contact-form h3 {
   font-size: 1.25rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .form-row {
@@ -1777,7 +1824,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   flex-direction: column;
   gap: 0.4rem;
   font-size: 0.9rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--text-secondary);
 }
 
@@ -2092,7 +2139,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .profile-placeholder span {
   font-size: clamp(3.5rem, 10vw, 5rem);
-  font-weight: 900;
+  font-weight: 500;
   letter-spacing: 0.06em;
   background: var(--gradient-accent);
   -webkit-background-clip: text;
@@ -2173,7 +2220,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .edit-drawer-header h2 {
   font-size: 1.1rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .edit-status {
@@ -2181,7 +2228,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   padding: 0.65rem 0.9rem;
   border-radius: 0.65rem;
   font-size: 0.86rem;
-  font-weight: 700;
+  font-weight: 500;
   border: 1px solid var(--accent-primary);
   background-color: var(--accent-soft);
   color: var(--text-primary);
@@ -2213,7 +2260,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .edit-block h3 {
   font-size: 0.98rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 .edit-preview-row {
@@ -2293,7 +2340,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .edit-item-title {
   font-size: 0.85rem;
-  font-weight: 700;
+  font-weight: 500;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -2316,7 +2363,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .learning-card h3 {
   font-size: 1.15rem;
-  font-weight: 800;
+  font-weight: 600;
   margin-bottom: 0.45rem;
 }
 
@@ -2346,7 +2393,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   text-align: center;
   background: radial-gradient(circle at top left, var(--accent-soft), var(--bg-secondary));
   color: var(--accent-primary);
-  font-weight: 800;
+  font-weight: 600;
   font-size: 1rem;
 }
 
@@ -2371,7 +2418,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   border-radius: 0.6rem;
   background: var(--gradient-accent);
   color: var(--accent-contrast);
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.9rem;
 }
 
@@ -2424,7 +2471,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   border: 1px solid var(--border-hover);
   color: var(--text-primary);
   font-size: 0.84rem;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.55;
 }
 
@@ -2456,7 +2503,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .upload-dropzone p {
   font-size: 0.88rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .upload-form select,
@@ -2603,7 +2650,7 @@ html[dir="rtl"] .project-card:hover .project-open svg {
 
 .exp-cert-hint {
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--accent-primary);
 }
 
@@ -2640,11 +2687,81 @@ html[dir="rtl"] .project-card:hover .project-open svg {
   align-items: center;
   gap: 0.35rem;
   font-size: 0.9rem;
-  font-weight: 700;
+  font-weight: 500;
   color: var(--text-secondary);
   transition: color 0.2s ease;
 }
 
 .quick-link:hover {
   color: var(--accent-primary);
+}
+
+/* =========================================================
+   Typography refinements
+   Restraint over weight: display copy drops to a light regular,
+   headings to a medium, and tracking is only ever applied to Latin
+   (letter-spacing breaks the rhythm of joined Arabic script).
+   ========================================================= */
+body {
+  line-height: 1.75;
+}
+
+.hero-title,
+.section-title,
+.section-eyebrow,
+.hero-greeting,
+.hero-role,
+.project-panel-body h2,
+.pp-block h3 {
+  letter-spacing: 0;
+}
+
+.hero-title {
+  font-weight: 400;
+  line-height: 1.38;
+}
+
+.hero-greeting {
+  font-weight: 400;
+}
+
+.hero-role {
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.hero-badge {
+  font-weight: 500;
+}
+
+.hero-tagline {
+  line-height: 1.85;
+}
+
+.section-title {
+  font-weight: 500;
+  line-height: 1.38;
+}
+
+.section-eyebrow {
+  font-weight: 500;
+}
+
+/* Latin display: tighter, more deliberate spacing */
+html[dir="ltr"] .hero-title {
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  line-height: 1.1;
+}
+
+html[dir="ltr"] .section-title {
+  letter-spacing: -0.012em;
+}
+
+html[dir="ltr"] .section-eyebrow {
+  letter-spacing: 0.14em;
+}
+
+html[dir="ltr"] .pp-block h3 {
+  letter-spacing: 0.1em;
 }

@@ -658,6 +658,15 @@ const STORAGE_LANG_KEY = "osama_portfolio_lang";
 const STORAGE_CUSTOM_COLORS_KEY = "osama_portfolio_custom_colors";
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* The hero background loop is decoration: never play it for someone who
+   asked their device for less motion. The poster frame stays in place. */
+const heroLoopVideo = document.getElementById("hero-loop");
+if (heroLoopVideo && prefersReducedMotion) {
+  heroLoopVideo.removeAttribute("autoplay");
+  heroLoopVideo.autoplay = false;
+  heroLoopVideo.pause();
+}
 const isDesktopPointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 const isMobileViewport = () => window.innerWidth < 768;
 

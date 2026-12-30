@@ -2932,7 +2932,7 @@ html[dir="ltr"] .section-title {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.7;
+  opacity: 1;
 }
 
 .hero-video-bg::after {
@@ -2941,8 +2941,8 @@ html[dir="ltr"] .section-title {
   inset: 0;
   background:
     linear-gradient(180deg,
-      rgba(5, 8, 17, 0.66) 0%,
-      rgba(5, 8, 17, 0.44) 40%,
-      rgba(5, 8, 17, 0.52) 72%,
-      rgba(5, 8, 17, 0.72) 100%);
+      rgba(5, 8, 17, 0.55) 0%,
+      rgba(5, 8, 17, 0.30) 40%,
+      rgba(5, 8, 17, 0.38) 72%,
+      rgba(5, 8, 17, 0.62) 100%);
 }
